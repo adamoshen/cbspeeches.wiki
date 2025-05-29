@@ -1,4 +1,4 @@
-Repository directories:
+## Repository directories:
 
 - `docs/handout`: contains the handouts for working group meetings.
 
