@@ -1,4 +1,4 @@
-Users must first be added to the Microsoft Azure organization (the "organization" is your subscription service). Once a user has been invited (even if they have not yet accepted the invitation), their data access privileges can be modified.
+Users must first be added to the Microsoft Azure organization (the "organization" is the Microsoft Azure subscription service). Once a user has been invited (even if they have not yet accepted the invitation), their data access privileges can be modified.
 
 ## 1. Granting user access to Microsoft Azure organization
 
