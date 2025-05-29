@@ -9,7 +9,7 @@ Users must first be added to the Microsoft Azure organization (the "organization
 5. In the main pane, click "+ New User" -> "Invite external user".
 6. Fill out the information in the "Basics" tab. The email address must be a Microsoft email address, whether a personal email address or an enterprise email address (work / school, etc). Optionally, under the "Properties" tab, modify the User Type between Guest and Member. Click "Review + Invite" when done.
 
-## 2. Assigning data storage permissions
+## 2. Assigning data access permissions
 
 1. Return to "All services" via the left-side menu bar.
 2. Find the service "Storage accounts".
