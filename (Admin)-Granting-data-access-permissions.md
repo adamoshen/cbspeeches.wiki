@@ -13,7 +13,7 @@ Users must first be added to the Microsoft Azure organization (the "organization
 
 1. Return to "All services" via the left-side menu bar.
 2. Find the service "Storage accounts".
-3. Select the storage account (`cbspeeches1`).
+3. Select the storage account (`cbspeeches1`). Proceed to Step 4 to grant permissions for the **storage account**. To only grant permissions for the specific **storage container** (`cbspeeches`), navigate to "Data storage" -> "Containers" -> `cbspeeches` before proceeding to Step 4.
 4. In the new left-side menu, navigate to "Access Control (IAM)".
 5. Click the "Role Assignments" tab to view all members and their role assignments.
 6. To modify a user's role assignment, click "+ Add" -> "Add role assignment".
