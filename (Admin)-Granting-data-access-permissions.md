@@ -5,7 +5,7 @@ Users must first be added to the Microsoft Azure organization (the "organization
 1. Login to the Microsoft Azure portal.
 2. In the left-side menu bar, select "All services".
 3. Find the service "Microsoft Entra ID".
-4. In the left-side menu, navigate to Manage -> Users.
+4. In the left-side menu, navigate to "Manage" -> "Users".
 5. In the main pane, click "+ New User" -> "Invite external user".
 6. Fill out the information in the "Basics" tab. The email address must be a Microsoft email address, whether a personal email address or an enterprise email address (work / school, etc). Optionally, under the "Properties" tab, modify the User Type between Guest and Member. Click "Review + Invite" when done.
 
